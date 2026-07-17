@@ -1,0 +1,7 @@
+gpiozero
+RPi.GPIO
+opencv-python
+luma.oled
+pillow
+numpy
+smbus2
